@@ -14,11 +14,27 @@ I build predictive models in Python and turn SQL data into interactive reports. 
 
 ## Visual analytics
 
-[![Used car sale prices and regional retail sales](https://raw.githubusercontent.com/mohamedhakim112/analytics-gallery/main/featured.svg)](https://github.com/mohamedhakim112/analytics-gallery)
+| [Used car sales](https://github.com/mohamedhakim112/used-car-sales) | [Revenue and profit](https://github.com/mohamedhakim112/revenue-profit-power-bi) |
+| :--- | :--- |
+| [![Used car sales](https://raw.githubusercontent.com/mohamedhakim112/used-car-sales/main/preview.svg)](https://github.com/mohamedhakim112/used-car-sales) | [![Revenue and profit](https://raw.githubusercontent.com/mohamedhakim112/revenue-profit-power-bi/main/preview.svg)](https://github.com/mohamedhakim112/revenue-profit-power-bi) |
+| Hatchbacks led by volume with **679 sales**. Convertibles had the highest mean price at **$8,650**. | The US generated **11.07 million** in profit. Explore the breakdown by country and product category in Power BI. |
 
-Hatchbacks led by volume with **679 sales**, while convertibles had the highest average selling price at **$8,650**. In retail, the East led on sales even though the West recorded more order lines.
+### Python studies
 
-[Explore six studies](https://github.com/mohamedhakim112/analytics-gallery) · [Inspect the Python notebook](https://github.com/mohamedhakim112/analytics-gallery/blob/main/analysis.ipynb) · [See three Power BI report designs](https://github.com/mohamedhakim112/analytics-gallery/tree/main/power-bi)
+| Project | What the data shows |
+| :--- | :--- |
+| [Retail sales](https://github.com/mohamedhakim112/retail-sales) | The East generated more sales despite having 355 fewer order lines than the West. |
+| [London housing](https://github.com/mohamedhakim112/london-housing) | Two-bedroom homes had the highest mean price in a sample of 1,000 properties. |
+| [Shopping trends](https://github.com/mohamedhakim112/shopping-trends) | Clothing accounted for 44.7% of spending across 3,900 purchases. |
+| [Work arrangements](https://github.com/mohamedhakim112/workforce-analysis) | Remote work made up 40% of two million records across seven departments. |
+
+### Power BI reports
+
+| Project | What the data shows |
+| :--- | :--- |
+| [Regional sales](https://github.com/mohamedhakim112/regional-sales-power-bi) | The North led with 11,962 units across 11 products. |
+| [Employee training](https://github.com/mohamedhakim112/hr-training-power-bi) | Communication Skills led five training programs with 705 records. |
+| [Employment status](https://github.com/mohamedhakim112/employee-status-power-bi) | 81.9% of the 3,000 employees were active at the reporting date. |
 
 ## Data engineering and business intelligence
 
