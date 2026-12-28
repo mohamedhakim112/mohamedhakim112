@@ -12,6 +12,14 @@ I build predictive models in Python and turn SQL data into interactive reports. 
 | Change the budget and compare seven models. XGBoost led on the test set with an R² of **0.8524** on log revenue. | Explore **2,786,363 trips** from January 2024. Peak-hour trips took slightly longer but cost **$0.65 less** on average. |
 | [Open predictor](https://mohamedhakim112.github.io/movie-revenue/) · [Models and results](https://github.com/mohamedhakim112/movie-revenue) | [Open dashboard](https://mohamedhakim112.github.io/nyc-taxi/) · [Analysis notebook](https://github.com/mohamedhakim112/nyc-taxi/blob/main/analysis.ipynb) |
 
+## Visual analytics
+
+[![Used car sale prices and regional retail sales](https://raw.githubusercontent.com/mohamedhakim112/analytics-gallery/main/featured.svg)](https://github.com/mohamedhakim112/analytics-gallery)
+
+Hatchbacks led by volume with **679 sales**, while convertibles had the highest average selling price at **$8,650**. In retail, the East led on sales even though the West recorded more order lines.
+
+[Explore six studies](https://github.com/mohamedhakim112/analytics-gallery) · [Inspect the Python notebook](https://github.com/mohamedhakim112/analytics-gallery/blob/main/analysis.ipynb) · [See three Power BI report designs](https://github.com/mohamedhakim112/analytics-gallery/tree/main/power-bi)
+
 ## Data engineering and business intelligence
 
 ### [Open University learning analytics](https://github.com/mohamedhakim112/oulad-analytics)
